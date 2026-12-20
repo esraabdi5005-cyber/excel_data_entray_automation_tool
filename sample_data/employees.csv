@@ -1,0 +1,9 @@
+Full Name,Email Address,Phone Number,Department,Job Position,Registration Date
+Liam O'Connor,liam.oconnor@northstar-ops.example,+1-555-0131,Engineering,Backend Engineer,2026-11-12
+Sofia Alverez,sofia.alverez@northstar-ops.example,+1-555-0132,Marketing,Growth Strategist,11/18/2026
+Noah Takahashi,noah.takahashi@northstar-ops.example,+1-555-0133,Finance,Financial Analyst,2026-11-24
+Amara Okafor,amara.okafor@northstar-ops.example,+1-555-0134,Product,UX Researcher,2026-12-01
+Elena Rostova,ELENA.ROSTOVA@northstar-ops.example,+1-555-0101,Engineering,Staff Software Engineer,2026-12-03
+Liam O'Connor,liam.oconnor@northstar-ops.example,+1-555-0131,Engineering,Backend Engineer,2026-12-04
+Marcus Bell,marcus-bell-invalid-email,+1-555-0135,Sales,Account Executive,2026-12-05
+,priya.nair@northstar-ops.example,123,,Operations Coordinator,invalid-date
