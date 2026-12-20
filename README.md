@@ -152,9 +152,14 @@ pytest -v
 
 ## Screenshots
 
-> Add screenshots of your running dashboard in the `screenshots/` directory:
->
-> - `screenshots/dashboard_overview.png` — Dashboard KPIs, preview table, and department chart
-> - `screenshots/manual_data_entry.png` — Validated employee entry form
-> - `screenshots/bulk_csv_import.png` — CSV column mapping and pre-import validation tabs
-> - `screenshots/export_workbook.png` — Formatted Excel export summary
+### Dashboard Overview
+![Dashboard Overview](screenshots/dashboard_overview.png)
+
+### Upload Excel File & Worksheet Selection
+![Upload Excel File](screenshots/upload_excel_file.png)
+
+### Data Validation Audit
+![Data Validation Audit](screenshots/data_validation.png)
+
+### Export Updated Workbook
+![Export Updated Workbook](screenshots/export_workbook.png)
